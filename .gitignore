@@ -1,0 +1,26 @@
+# Python
+# Byte-code files
+*.pyc
+__pycache__/
+# Distributions and packaging
+.Python
+build/
+dist/
+wheels/
+*.egg-info/
+# Environments
+.venv/
+venv/
+env/
+# IDEs and other
+.vscode/        # VS Code configuration folder (optional, see notes below)
+.idea/          # PyCharm IDE
+.mypy_cache/    # Mypy static analysis cache
+.pytest_cache/  # Pytest cache
+.ruff_cache/    # Ruff linter cache
+# Other
+pip-log.txt
+pip-delete-this-arg.txt
+.project
+*.log
+*.sqlite3
